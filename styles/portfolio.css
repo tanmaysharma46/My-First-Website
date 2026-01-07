@@ -1,0 +1,312 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* shared style  */
+.btn{
+    background-color: #FD6E0A;
+    border-radius: 5px;
+    color: white;
+   
+    border: none;
+    padding: 18px 35px;
+    font-size: 20px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.font-open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+  
+ 
+}
+/* this is for mary text  */
+.logo h2{
+    font-size: 45px ;
+    font-weight: 900;
+
+}
+.color-orange{
+    color: #FD6E0A;
+}
+
+
+header{
+    padding-top: 50px;
+    background: url(../images/developer.png),url(../images/header_bg.png),#FFF8F3;
+    background-repeat: no-repeat;
+    background-position: 23px 38px,bottom right;
+
+background-color: #FFF8F3;
+}
+nav{
+    width:71% ;
+    max-width: 1140px;
+    /* border: 1px solid red; */
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+nav .menu{
+    display: flex;
+    list-style-type: none;
+    gap: 51px;
+    align-items: center;
+
+}
+nav .menu a{
+    font-size: 20px;
+    color: #474747;
+    text-decoration: none;
+}
+
+
+#banner{
+    /* border: 1px solid red; */
+    margin: 47px 38px 0px 230px;
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+    
+
+    
+}
+#banner .banner-content h2{
+    font-size: 45px;
+    color: #474747;
+    font-weight: 600;
+    margin-bottom: 5px;
+
+
+
+
+}
+.banner-content{
+    width: 585px;
+    height: 356px;
+}
+#banner .banner-content h1{
+    font: 85px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 20px;
+}
+#banner .banner-content p{
+    font-size: 18px;
+    color: #757575;
+    line-height: 30px;
+
+    margin-bottom: 30px;
+    
+    
+}
+#banner .banner-image img{
+    max-width: 585px;
+    vertical-align: middle;
+
+}
+
+#about{
+    padding-top: 130px;
+
+
+}
+.section-heading{
+    max-width: 827px;
+    text-align: center;
+    margin: 0 auto;
+}
+.section-heading h2{
+    font-weight: bold;
+    font-size: 35px;
+    padding-bottom:30px ;
+
+}
+.section-heading p{
+    font-size: 18px;
+    padding-bottom: 30px;
+    color: #757575;
+    line-height: 30px;
+
+}
+#about .about-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #FFF8F3;
+    padding: 131px 156px;
+
+}
+.about-info{
+    display: flex;
+    justify-content: space-around;
+
+    
+
+}
+.info-card p{
+    color: #757575;
+
+}
+.about-info h4{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#skills,#resume{
+    padding-top: 130px;
+
+}
+.skills-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto ;
+
+}
+.skill-box{
+    
+    display: flex;
+    justify-content: space-around;
+    gap: 24px;
+}
+.skill-card{
+    border: 1px solid rgba(0, 0, 0, 0.048);
+    padding: 30px ;
+    max-width: 267px;
+    box-shadow: 0 6px 50px 0 #00000027;
+}
+.skill-box img{
+    max-width: 44px;
+    margin-bottom: 30px;
+}
+.skill-card h3{
+    font-size: 20px;
+    padding-bottom: 20px;
+
+}
+.skill-card p{
+    font-size: 16px;
+    line-height: 28px;
+    color: #757575;
+    
+}
+#resume .resume-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 113px auto 0;
+    display: flex; 
+    gap: 24px;
+    
+}
+.section-title h2{
+    font-size: 30px;
+ 
+    margin-bottom: 30px;
+    
+    color: #474747;
+
+
+
+}
+.resume-card{
+    max-width: 511px;
+    margin-right: 47px;
+}
+
+.card-title{
+    font-size: 0pxpx;
+    font-weight: bold;
+    color: #474747;
+    padding-bottom: 10px;
+}
+.card-info{
+    color: #757575;
+    padding-bottom: 20px;
+    font-size: 20px;
+
+
+
+
+}
+.class-text{
+    color: #757575;
+    line-height: 28px;
+    font-size: 16px;
+  
+    
+}
+.resume-container hr{
+    margin:30px 0;
+}
+
+
+.text-center{
+    text-align: center;
+    padding-top: 50px;
+}
+
+
+footer{
+    margin-top: 130px;
+    background-color: #FFF8F3;
+    padding: 130px 0;
+
+
+}
+.footer-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    gap: 116px;
+
+
+}
+
+.social{
+    max-width: 562px;
+
+}
+.footer-container h2{
+    color: #181818;
+    font-size: 35px;
+    margin-bottom: 20px;
+
+
+}
+.footer-container p{
+    font-size: 16px;
+    color: #474747;
+    line-height: 28px;
+    margin-bottom: 30px;
+
+    
+}
+.icons a{
+    margin-right: 24px;
+}
+.footer-container form input[type="text"]{
+    width: 461px;
+    padding: 18px 31px;
+    margin-bottom: 24px;
+    border: none;
+    border-radius: 5px;
+    color: #757575;
+
+}
+.footer-container form textarea {
+    width: 461px;
+    border: none;
+    margin-bottom: 24px;
+    border-radius: 5px;
+    color: #757575;
+    padding: 18px 31px;
+}
+
+
